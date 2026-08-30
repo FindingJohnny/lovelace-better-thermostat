@@ -193,7 +193,7 @@ class BetterThermostat extends LitElement {
         return html`
           <round-slider
             class="thermostat-item hvac-cool-mode"
-            value="${this.currentTemp}"
+            value="${this.temperature}"
             min="${this.minTemp}"
             max="${this.maxTemp}"
             step="1"
@@ -210,7 +210,7 @@ class BetterThermostat extends LitElement {
         return html`
           <round-slider
             class="thermostat-item hvac-heat-mode"
-            value="${this.currentTemp}"
+            value="${this.temperature}"
             min="${this.minTemp}"
             max="${this.maxTemp}"
             step="1"
